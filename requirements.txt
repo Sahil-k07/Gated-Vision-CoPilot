@@ -1,0 +1,10 @@
+opencv-python
+numpy
+ultralytics
+openai-whisper
+sounddevice
+psutil
+torch
+torchvision
+keyboard
+ollama
